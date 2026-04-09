@@ -1,0 +1,22 @@
+__pycache__/
+*.pyc
+*.pyo
+
+# virtual env
+venv/
+.env
+
+# logs
+logs/
+
+# OS files
+.DS_Store
+
+# data 
+data/
+
+# notebook checkpoints
+.ipynb_checkpoints/
+
+# docker
+*.log
