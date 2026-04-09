@@ -29,6 +29,7 @@ Client → FastAPI API → ML Model → Prediction
 
 ## 📂 Project Structure
 
+```
 ml-api-project/
 │
 ├── app/
@@ -39,6 +40,7 @@ ml-api-project/
 ├── Dockerfile
 ├── requirements.txt
 ├── README.md
+```
 
 ---
 
