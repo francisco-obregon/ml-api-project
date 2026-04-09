@@ -10,10 +10,11 @@ A trained classification model is exposed through an API endpoint, allowing user
 
 ## 🧠 Project Architecture
 
+```
 Client → FastAPI API → ML Model → Prediction
                     ↓
                    Docker
-
+```
 ---
 
 ## ⚙️ Tech Stack
